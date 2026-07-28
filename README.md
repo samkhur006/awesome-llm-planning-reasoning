@@ -119,6 +119,7 @@ Whether you're a researcher, developer, or enthusiast, this repository serves as
 | TravelPlanner: A Benchmark for Real-World Planning with Language Agents  | [arXiv](https://arxiv.org/pdf/2402.01622)| [GitHub](https://github.com/OSU-NLP-Group/TravelPlanner) | ICML 24 | 23 Jun 2024 | [Project](https://osu-nlp-group.github.io/TravelPlanner/) |
 | GraCoRe: Benchmarking Graph Comprehension and Complex Reasoning in Large Language Models  | [arXiv](https://arxiv.org/pdf/2407.02936)| [GitHub](https://github.com/ZIKEYUAN/GraCoRe) | arXiv | 3 Jul 2024 | |
 | AppWorld: A Controllable World of Apps and People for Benchmarking Interactive Coding Agents  | [arXiv](https://arxiv.org/pdf/2407.18901)| [GitHub](https://github.com/stonybrooknlp/appworld/) | ACL 24 | 26 Jul 2024 | [Project](https://appworld.dev/) [Video](https://appworld.dev/video)|
+| ClawBench: Can AI Agents Complete Everyday Online Tasks? | [arXiv](https://arxiv.org/abs/2604.08523) | [GitHub](https://github.com/reacher-z/ClawBench) | arXiv | 28 Apr 2026 | [Project](https://claw-bench.com) |
 
 
 ## Miscellaneous
@@ -190,6 +191,5 @@ If you found this repository useful, please consider citing our papers:
 The original setup of this repository is by [Sambhav Khurana](https://github.com/samkhur006).
 
 For a full list of all authors and contributors, see [the contributors page](https://github.com/samkhur006/awesome-llm-planning-reasoning/graphs/contributors).
-
 
 
