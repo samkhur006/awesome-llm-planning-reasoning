@@ -134,6 +134,7 @@ Whether you're a researcher, developer, or enthusiast, this repository serves as
 | What's the Magic Word? A Control Theory of LLM Prompting | [arXiv](https://arxiv.org/pdf/2310.04444) | -- | arXiv | 3 Jul 2024 |  ||
 | AGENTGEN: Enhancing Planning Abilities for Large Language Model based Agent via Environment and Task Generation| [arXiv](https://arxiv.org/pdf/2408.00764) | --  | arXiv | 1 Aug 2024 |  |
 | Generative Verifiers: Reward Modeling as Next-Token Prediction | [arXiv](https://arxiv.org/pdf/2408.15240) | --  | arXiv | 27 Aug 2024 |  |
+| [ReMynd](https://remyndai.com) | [remyndai.com](https://remyndai.com) | Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent. | - | - | - |
 
 
 ## Additional Resources
